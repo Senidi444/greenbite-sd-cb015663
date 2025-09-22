@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Healthy Recepies</title>
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Playwrite+CA:wght@100..400&family=Story+Script&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Petit+Formal+Script&family=Playwrite+CA:wght@100..400&family=Story+Script&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="mindfulness-page">
+        
+<header>
+  <nav class="navbar">
+    <div class="logo">
+        <img src="images/logo.jpg" alt="logo">
+    </div>
+
+    
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recepies.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+    
+        
+       <h1>~ Mindfulness Practice ~</h1>
+       <p class="mindfulness-intro">Mindfulness is the act of paying full attention to the current moment, 
+        developing awareness without judgment. Mindfulness practice allows room to observe your thoughts, feelings, 
+        and body sensations, developing clarity, peace, and resilience. Through guided meditation, directed breathing, 
+        or even simply paying attention to where you are, consistent practice reduces stress, improves well-being, and increases your engagement with yourself and the world. 
+        Mindfulness isn't about avoiding life; it's about fully engaging in it, one moment at a time.</p>
+
+      
+
+      <div class="box">
+          <p class="instructions">Follow the circle.<br>Inhale as it expands, Exhale as it shrinks<br></p>
+          <div class="circle"></div>
+          <div id="timer">15:00</div>
+          <div class="mtimer-buttons">
+              <button class="btn start-btn">START</button> 
+              <button class="btn reset-btn">RESET</button>
+          </div>
+      </div>
+        
+
+       <div class="sounds">
+          <h2>Ambient Sounds</h2>
+            <div class="sounds-grid">
+                <button class="sound-btn" data-sound="rain">🌧️ Rain</button>
+                <button class="sound-btn" data-sound="ocean">🌊 Ocean</button>
+                <button class="sound-btn" data-sound="forest">🌲 Forest</button>
+                <button class="sound-btn" data-sound="wind">💨 Wind</button>
+            </div>
+
+            <audio id="rain" src="sounds/real-rain-sound-379215.mp3" loop></audio>
+            <audio id="ocean" src="sounds/ocean-beach-waves-332383.mp3" loop></audio>
+            <audio id="forest" src="sounds/heavy-wind-noise-in-the-mountains-and-pine-trees-402291.mp3" loop></audio>
+            <audio id="wind" src="sounds/birds-singing-in-and-leaves-rustling-with-the-wind-14557.mp3" loop></audio>
+       </div>
+        
+
+       <div id="sessions">Sessions Completed: 0</div>
+       
+
+    
+    <footer>
+        <h3>~ Subscribe to our Newsletter ~</h3>
+        <form id="Newsletter-form">
+           <input type="email" id="email" placeholder="Enter your email" required>
+           <button type="submit">Subscribe</button>
+        </form>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="recepies.html">Recipes</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="workout.html">Workouts</a>
+            <a href="mindfulness.html">Mindfulness</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </footer>
+
+
+       
+<script src="mindfulness.js"></script>
+</body>    
+</html>

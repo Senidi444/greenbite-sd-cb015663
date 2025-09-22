@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Healthy Recepies</title>
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Playwrite+CA:wght@100..400&family=Story+Script&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Petit+Formal+Script&family=Playwrite+CA:wght@100..400&family=Story+Script&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="mindfulness-page">
+        
+<header>
+  <nav class="navbar">
+    <div class="logo">
+        <img src="images/logo.jpg" alt="logo">
+    </div>
+
+    
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recepies.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+    <div class="contact">
+        <h1>Contact & Feedback</h1>
+        <p>We'd love to know what you found helpful!</p>
+    </div>
+
+    <section class="contact-form">
+        <div class="form-card">
+            <h2>Send us a message</h2>
+            <form id="feedback">
+               <div class="formgroup-label">
+                   <label for="name">Name *</label>
+                   <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="formgroup-label">
+                   <label for="email">Email *</label>
+                   <input type="email" id="Cemail" name="email" required>
+                </div>
+
+                <div class="formgroup-label">
+                   <label for="message">Message *</label>
+                   <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send</button>
+             
+                <div id="confirmation">
+                    <h3>Thank you!</h3>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="faq-card">
+            <h2>Frequently asked questions</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What is GreenBite? <span class="arrow">⏏</span>
+                </button>
+                <div class="faq-answer">
+                    <p>GreenBite helps you stay healthy with recipes, workouts, and wellness tips.</p>
+                </div>
+           </div>
+
+           <div class="faq-item">
+               <button class="faq-question">
+                    Is the calorie calculator accurate? <span class="arrow">⏏</span>
+               </button>
+               <div class="faq-answer">
+                   <p>Yes, it uses scientific formulas but results may vary for each person.</p>
+               </div>
+           </div>
+
+           <div class="faq-item">
+               <button class="faq-question">
+                    Can beginners use workouts? <span class="arrow">⏏</span>
+               </button>
+               <div class="faq-answer">
+                <p>Yes! We have workouts for all fitness levels.</p>
+               </div>
+           </div>
+
+           <div class="faq-item">
+               <button class="faq-question">
+                    Is GreenBite free? <span class="arrow">⏏</span>
+               </button>
+               <div class="faq-answer">
+                   <p>Yes, everything is completely free to use!</p>
+               </div>
+           </div>
+        </div>
+    </section>
+
+    <section class="map">
+        <div class="map-card">
+            <h2>Visit our HQ</h2>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.798467386266!2d79.97036831477!3d6.914712594991!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae256db1a6771c5%3A0x2c63e344ab9a7536!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2slk!4v1620000000000!5m2!1sen!2slk"
+                    width = "100%"
+                    height = "400"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <h3>~ Subscribe to our Newsletter ~</h3>
+        <form id="Newsletter-form">
+           <input type="email" id="email" placeholder="Enter your email" required>
+           <button type="submit">Subscribe</button>
+        </form>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="recepies.html">Recipes</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="workout.html">Workouts</a>
+            <a href="mindfulness.html">Mindfulness</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </footer>
+
+
+<script src="contact.js"></script>
+</body>    
+</html>

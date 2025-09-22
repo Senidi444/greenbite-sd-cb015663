@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="workout-page">
+
+<header>
+  <nav class="navbar">
+    <div class="logo">
+        <img src="images/logo.jpg" alt="logo">
+    </div>
+
+    
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recepies.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+    
+    <main class="workout-container">
+
+        <h1 class="workout-title"><i>~ Workout Generator ~</i></h1>
+        <p class="workout-intro">Pick your focus and gear for the day. Hit "Generate", start the timer, enjoy your workout!</p>
+
+        <section class="banner">
+            <div class="banner-text">
+                <h2>TIME<br>TO PUT FITNESS<br>FIRST</h2>
+            </div>
+            <div class="banner-image">
+                <img src="images/workout.jpg" alt="workout">
+            </div>
+        </section>
+         
+        <div class="bodypart-box">
+            <h2>Body Part :</h2>
+            <select id="bodypart" class="workout-input" required>
+                <option value="" disabled selected>select..</option>
+                <option value="full">Full Body</option>
+                <option value="upper">Upper Body</option>
+                <option value="lower">Lower Body</option>
+                <option value="core">Core</option>
+            </select>
+        </div>    
+
+        <section class="equipment">
+            <h2>~ Choose Your Equipment ~</h2>
+            <div class="equipment-cards"></div>
+            
+            <div class="card-container">
+                <div class="card">
+                    <img src="images/yoga.jpg" alt="yoga">
+                    <input type="checkbox" id="none">
+                    <label for="none">None</label>
+                </div> 
+                
+                <div class="card">
+                    <img src="images/Dumbbells.jpg" alt="dumbell">
+                    <input type="checkbox" id="dumbbells">
+                    <label for="dumbbells">Dumbbells</label>
+                </div>
+
+                <div class="card">
+                    <img src="images/barbells.jpg" alt="barbells">
+                    <input type="checkbox" id="barbells">
+                    <label for="barbells">Barbells</label>
+                </div>
+
+                <div class="card">
+                    <img src="images/leg-press.jpg" alt="leg-press">
+                    <input type="checkbox" id="legpress">
+                    <label for="legpress">Leg-Press</label>
+                </div>
+            
+                <div class="card">
+                    <img src="images/resistance-bands.jpg" alt="bands">
+                    <input type="checkbox" id="resistanceband">
+                    <label for="resistanceband">Resistance-Bands</label>
+                </div>
+
+                <div class="card">
+                    <img src="images/stairmaster.jpg" alt="stair">
+                    <input type="checkbox" id="stairmaster">
+                    <label for="stairmaster">Stair-Master</label>
+                </div>
+
+                <div class="card">
+                    <img src="images/stationary-bikes.jpg" alt="bike">
+                    <input type="checkbox" id="stationarybike">
+                    <label for="stationarybike">Stationary-Bike</label>
+                </div>
+
+                <div class="card">
+                    <img src="images/treadmil.jpg" alt="treadmil">
+                    <input type="checkbox" id="Treadmil">
+                    <label for="Treadmil">Treadmil</label>
+                </div>
+            </div>
+        </section>
+        
+        <button type="button" id="generation" class="Ebtn"> GENERATE</button>
+
+        <div class="workout-timer-container">
+            <section class="workout-card">
+                <h2>~Your Workout~</h2>
+                <ol id="plan"></ol>
+            </section>
+
+        <section class="workout-card workout-timer">
+            <h2>~Exercise Timer~</h2>
+            <div id="time" class="timer">00:45</div>
+            <p id="current">Ready?</p>
+            <div class="timer-buttons">
+                <button type="button" id="startbtn" class="ebtn">START</button>
+                <button type="button" id="pausebtn" class="ebtn">PAUSE</button>
+                <button type="button" id="restartbtn" class="ebtn">RESTART</button>
+            </div>
+        </section>
+    </div>
+</main>
+
+
+
+    <footer>
+        <h3>~ Subscribe to our Newsletter ~</h3>
+        <form id="Newsletter-form">
+            <input type="email" id="email" placeholder="Enter your email" required>
+           <button type="submit">Subscribe</button>
+        </form>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="recepies.html">Recipes</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="workout.html">Workouts</a>
+            <a href="mindfulness.html">Mindfulness</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </footer>
+
+
+<script src="workouts.js"></script>
+</body>    
+</html>

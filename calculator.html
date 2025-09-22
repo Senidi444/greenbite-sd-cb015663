@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie & Nutrition Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="calculatorbody" >
+    
+<header>
+  <nav class="navbar">
+    <div class="logo">
+        <img src="images/logo.jpg" alt="logo">
+    </div>
+
+    
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recepies.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<div class="calculator-title">
+    <h2>~ Calorie and Nutrition Calculator ~</h2>
+</div>
+
+<div class="cal-intro">
+    <p>Stay on track with your health goals by knowing how much energy your body really needs.
+    Quick, simple, and personalized just for you.</p>
+</div>
+
+<div class="calculator-box">
+    <form id="calform">
+        <label> Age (years):</label>
+        <input type="number" id="age" required>
+   
+        <label>Gender:</label>
+        <select id="gender" required>
+            <option value="" disabled selected hidden>Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+
+        <label>Weight (kg):</label>
+        <input type="number" id="weight" required>
+
+        <label>Height (cm):</label>
+        <input type="number" id="height" required>
+
+        <label>Activity Level:</label>
+        <select id="activity" required>
+          <option value="" disabled selected hidden>Select Activity</option>
+          <option value="1.2">Sedentary</option>
+          <option value="1.375">Lightly active</option>
+          <option value="1.55">Moderately active</option>
+          <option value="1.725">Very active</option>
+          <option value="1.9">Super active</option>
+        </select>
+
+        <button type="button" class="cbtn" onclick="calculate()">Calculate</button>
+    </form>
+
+    <div id="results">
+      <h3>Results:</h3>
+      <p><strong>BMR:</strong> <span id="bmr"></span> kcal/day</p>
+      <p><strong>TDEE:</strong> <span id="tdee"></span> kcal/day</p>
+
+      <div class="progress">
+        <div class="bar"><div id="carbsBar"><p>Carbs: <span id="carbs"></span> g</p></div></div>
+        
+      </div>
+      <div class="progress">
+        <div class="bar"><div id="proteinBar"><p>Protein: <span id="protein"></span> g</p></div></div>
+      </div>
+      <div class="progress">
+        <div class="bar"><div id="fatBar"><p>Fat: <span id="fat"></span> g</p></div></div>
+      </div>
+    </div>
+</div> 
+
+<footer>
+    <h3>~ Subscribe to our Newsletter ~</h3>
+    <form id="Newsletter-form">
+        <input type="email" id="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="recepies.html">Recipes</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="workout.html">Workouts</a>
+        <a href="mindfulness.html">Mindfulness</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</footer>
+
+<script src="calculator.js"></script>
+</body>
+</html>

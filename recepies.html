@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Healthy Recepies</title>
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Playwrite+CA:wght@100..400&family=Story+Script&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Petit+Formal+Script&family=Playwrite+CA:wght@100..400&family=Story+Script&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="recipe-page">
+        
+<header>
+  <nav class="navbar">
+    <div class="logo">
+        <img src="images/logo.jpg" alt="logo">
+    </div>
+
+    
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recepies.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+    <div class="rcard-container">
+        <input type="text" placeholder="Search..." class="search-bar">
+        <h1 class="page-title">~ Everyday Meals, But Better ~</h1>
+    </div>       
+        <p class="recipe-intro">
+            Explore our handpicked collection of sweet and savory dishes - 
+            meals that are quick, convinient, and bursting with flavor. 
+            Each recipe is designed to make healthy eating simple, delicious, 
+            and something you'll look forward to everyday!
+        </p>
+        
+    <div class="segment" id="breakfast">
+    <h2 class="segment-title">Breakfast</h2>
+    <div class="recipe-container">
+        <div class="rcard">
+            <img src="images/Frozen.youghurt.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Chilled Frozen Yogurt</h3>
+                <p>Creamy, cold, and rich dessert that melts in the mouth, light but flavor-packed. Perfect for refreshing oneself on a day.</p><br>
+                <button onclick="readMore(1)">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/allrounder.omlette.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Fluffy Packed Omlette</h3>
+                <p>Golden eggs with light yet abundant fillings folded together. Protein-rich dish that is satisfying as much as it is filling.</p><br>
+                <button onclick="readMore('2')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/avacado.toast.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Creamy Avocado Toast</h3>
+                <p>Crispy toast covered in buttery rich avocado and a sprinkle of spice. A healthy and plain breakfast that can fill you up.</p><br>
+                <button onclick="readMore('3')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/overnight.oat.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Fruity Overnight Oats</h3>
+                <p>Rehydrated oats chilled to perfection, topped with succulent fruits. Healthy, filling, and grab-and-go.</p><br>
+                <button onclick="readMore('4')">Read More</button>
+            </div>  
+        </div>
+    </div>
+</div>
+
+<div class="segment" id="lunch"> 
+    <h2 class="segment-title">Lunch</h2>
+    <div class="recipe-container">
+        <div class="rcard">
+            <img src="images/smoked.chicken.quinoa.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Smoky Chicken Quinoa</h3>
+                <p>Soft chicken combined with soft quinoa and a kick of smoky flavor. Balanced, protein-rich, and mouth-watering.</p><br>
+                <button onclick="readMore('5')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/stir.fry.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Colourful Veggie Stir-Fry</h3>
+                <p>Crisp, fresh vegetables tossed in a light stir-fry. Rainbow of flavors in each bite. Topped with any ground meat of choice.</p><br>
+                <button onclick="readMore('6')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/tuna.wrap.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Butter Tuna Wrap</h3>
+                <p>Tender tortilla wraps filled with creamy tuna and a touch of butter. Fast, flavorful, and energizing on the go.</p><br>
+                <button onclick="readMore('7')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/vermicelli.noodle.bowl.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Vibrant Vermicelli Noodle Bow</h3>
+                <p>Light noodles combined with crunchy vegetables and tangy dressing. A light bowl of well-balanced goodness.</p><br>
+                <button onclick="readMore('8')">Read More</button>
+            </div>  
+        </div>
+    </div>
+</div>
+
+<div class="segment" id="dinner">
+    <h2 class="segment-title">Dinner</h2>
+    <div class="recipe-container">
+        <div class="rcard">
+            <img src="images/pumpkin.soup.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Velvety Pumpkin Soup</h3>
+                <p>Smooth pumpkin pureed into a warm, comforting soup. Warm, rich, great with a slice of toast.</p><br>
+                <button onclick="readMore('9')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/ceaser.salad.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Crisp Ceasar Salad</h3>
+                <p>Crisp lettuce, creamy dressing, and a dash of cheese. The cool contemporary take on the classic.</p><br>
+                <button onclick="readMore('10')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/tomato.chickpea.salad.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Tomato-Chickpea Salad Salad</h3>
+                <p>Fresh tomatoes and hearty chickpeas tossed with herbs. Light, clean, and loaded with plant power.</p><br>
+                <button onclick="readMore('11')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/fusion.pasta.salad.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Fusion Pasta</h3>
+                <p>A colorful mix of pasta, vegetables, and bold flavors. Home comfort with a delicious contemporary spin.</p><br>
+                <button onclick="readMore('12')">Read More</button>
+            </div>  
+        </div>
+    </div>
+</div>
+
+<div class="segment" id="smoothies/drinks">
+    <h2 class="segment-title">Smoothies & Juices</h2>
+    <div class="recipe-container">
+        <div class="rcard">
+            <img src="images/mixed.berry.smoothie.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Mixed-Berry Smoothie</h3>
+                <p>Strawberries, blueberries, and raspberries blended into a rich, fruity drink. Sweet, tangy goodness.</p><br>
+                <button onclick="readMore('13')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/mango.smoothie.bowl.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Mango Smoothie Bowl</h3>
+                <p>Smooth blended mango topped with crunchy add-ins. A tropical bowl that's healthy and satisfying.</p><br>
+                <button onclick="readMore('14')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/turmeric.immunity.shot.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Ginger-Turmeric Immunity Shots</h3>
+                <p>A strong blend of ginger, turmeric, lemon and fresh honey. Tiny, but bursting with spicy health benefits.</p><br>
+                <button onclick="readMore('15')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/avacado.kiwi.juice.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Avocado-Kiwi Juice</h3>
+                <p>A refreshing green juice with creamy avocado and tangy kiwi. Nourishing and refreshing in one glass.</p><br>
+                <button onclick="readMore('16')">Read More</button>
+            </div>  
+        </div>
+    </div>
+</div>
+
+<div class="segment" id="snacks">
+    <h2 class="segment-title">Snacks</h2>
+    <div class="recipe-container"> 
+        <div class="rcard">
+            <img src="images/salmon.topped.cucumber.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Salmon-Cucmber Bites</h3>
+                <p>Thin slices of cucumber smothered with smoky salmon. An elegant, light snack packed with omega-3 goodness.</p><br>
+                <button onclick="readMore('17')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/mango.chia.pudding.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Mango-Coconut Chia Pudding</h3>
+                <p>Chia seeds soaked in coconut milk with mango layers. A creamy, tropical pudding that's thick like dessert.</p><br>
+                <button onclick="readMore('18')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/stuffed.peppers.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Stuffed Peppers</h3>
+                <p>Baked, filled bell peppers with savory, meaty stuffings. Colorful, filling, personalized with bursting flavor.</p><br>
+                <button onclick="readMore('19')">Read More</button>
+            </div>  
+        </div>
+
+        <div class="rcard">
+            <img src="images/peanutbutter.banana.ricecake.jpg" alt="rimg">
+            <div class="rcard-content">
+                <h3>Banana Rice Cakes</h3>
+                <p>Rice cakes topped with creamy peanut butter and banana slices. Easy and healthy snack with a hint of sweetness.</p><br>
+                <button onclick="readMore('20')">Read More</button>
+            </div>  
+        </div>
+    </div>
+</div>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+               <span id="close">&times;</span>
+               <h2 id="modal-title">Recipe Title</h2>
+
+               <h3>Ingredients</h3>
+               <ul id="ingredients"></ul>
+
+              <h3>Steps</h3>
+              <ol id="steps"></ol>
+
+              <h3>Nutrition (per serving)</h3>
+              <table id="nutrition-table"  style="border-collapse:collapse; width:100%; margin-top:10px;">
+                  <thead>
+                     <tr>
+                       <th>Nutrient</th>
+                       <th>Amount</th>
+                     </tr>
+                  </thead>
+                  <tbody>
+                  </tbody>
+               </table>
+           </div>
+       </div>
+
+
+
+        <footer>
+        <h3>~ Subscribe to our Newsletter ~</h3>
+        <form>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <button type="button" onclick="subscribe()">Subscribe</button>
+        </form>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="recepies.html">Recipes</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="workout.html">Workouts</a>
+            <a href="mindfulness.html">Mindfulness</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </footer>
+
+
+    <script src="recipes.js"></script>
+    </body>    
+</html>
